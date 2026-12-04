@@ -1,0 +1,20 @@
+{
+  "name": "programs",
+  "version": "1.0.0",
+  "description": "Runner",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node Runner.js"
+  },
+  "license": "ISC"
+}
